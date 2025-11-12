@@ -1,0 +1,14 @@
+body{
+    width: 500px;
+    background-color: rgb(251, 253, 254);
+    position: relative;
+}
+h2{
+    width: 500px;
+    position: 10;
+}
+.div{
+    border-width: 12px;
+    font-size: 25px;
+}
+

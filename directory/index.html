@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h2 style="font-size: 20px;color: rgb(45, 28, 28);">Booking Service</h2>
+
+<form class="form-horizontal">
+  <div class="form-group">
+    <label for="text" class="control-label col-xs-4">nama pesanan:</label> 
+    <div class="col-xs-8">
+      <input id="text" name="text" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="select" class="control-label col-xs-4">barang:</label> 
+    <div class="col-xs-8">
+      <select id="select" name="select" class="select form-control">
+        <option value="mobil">mobil</option>
+        <option value="peawat">motor</option>
+        <option value="tenk">kapal</option>
+      </select>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="radio" class="control-label col-xs-4">kategori pinjaman</label> 
+    <div class="col-xs-8">
+      <label class="radio-inline">
+        <input type="radio" name="radio" value="pribadi">
+              pribadi
+      </label>
+      <label class="radio-inline">
+        <input type="radio" name="radio" value="perusahaan">
+              perusahaan
+      </label>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="textarea" class="control-label col-xs-4">deksripsi kebutuhan:</label> 
+    <div class="col-xs-8">
+      <textarea id="textarea" name="textarea" cols="40" rows="5" class="form-control"></textarea>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="tanggal" class="control-label col-xs-4">tanggal:</label> 
+    <div class="col-xs-8">
+      <div class="input-group">
+        <input id="tanggal" name="tanggal" type="text" aria-describedby="tanggalHelpBlock" class="form-control"> 
+        <div class="input-group-addon">
+          <i class="fa fa-calendar"></i>
+        </div>
+      </div> 
+    
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="text1" class="control-label col-xs-4">reques monitor:</label> 
+    <div class="col-xs-8">
+      <input id="text1" name="text1" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="text2" class="control-label col-xs-4">telepon hp:</label> 
+    <div class="col-xs-8">
+      <input id="text2" name="text2" type="text" class="form-control">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="text3" class="control-label col-xs-4">email:</label> 
+    <div class="col-xs-8">
+      <input id="text3" name="text3" type="text" class="form-control" required="required">
+    </div>
+  </div> 
+  <div class="form-group row">
+    <div class="col-xs-offset-4 col-xs-8">
+      <button name="submit" type="submit" class="btn btn-primary">Submit</button>
+      <button name="Resest" type="reset" class="btn btn-primary">Reset</button>
+    </div>
+  </div>
+</form>
+    
+</body>
+</html>
